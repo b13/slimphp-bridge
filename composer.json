@@ -2,7 +2,7 @@
 	"name": "b13/slimphp-bridge",
 	"type": "typo3-cms-extension",
 	"description": "Provides a middleware for registering Slim PHP applications within TYPO3 Frontend Sites",
-	"homepage": "https://github.com/b13/slimphp-bridge",
+	"homepage": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=slimphp-bridge",
 	"keywords": ["typo3", "api", "slimphp", "psr-15"],
 	"license": "GPL-2.0-or-later",
 	"authors": [
@@ -13,7 +13,9 @@
 		}
 	],
 	"support": {
-		"issues": "https://github.com/b13/slimphp/issues"
+		"issues": "https://github.com/b13/slimphp/issues",
+		"docs": "https://github.com/b13/slimphp-bridge#readme",
+		"source": "https://github.com/b13/slimphp-bridge"
 	},
 	"require": {
 		"typo3/cms-core": "^13.4 || ^14.3",
