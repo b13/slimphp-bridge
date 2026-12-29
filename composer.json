@@ -13,8 +13,8 @@
 		}
 	],
 	"support": {
-		"issues": "https://github.com/b13/slimphp/issues",
-		"docs": "https://github.com/b13/slimphp-bridge#readme",
+		"issues": "https://github.com/b13/slimphp-bridge/issues",
+		"docs": "https://b13.com/typo3-extensions?utm_source=packagist&utm_medium=referral&utm_campaign=slimphp-bridge",
 		"source": "https://github.com/b13/slimphp-bridge"
 	},
 	"require": {
