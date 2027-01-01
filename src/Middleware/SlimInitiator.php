@@ -65,9 +65,10 @@ class SlimInitiator implements MiddlewareInterface
                 continue;
             }
 
-            // Handle only routes with a prefix matching the current request path
+            // Handle only routes with a prefix matching full segments of the current request path,
+            // so "/api" matches "/api" and "/api/v1", but not "/api-external"
             $prefix = $config['route'] ?? '/';
-            if (strpos($request->getUri()->getPath(), $prefix) !== 0) {
+            if (!str_starts_with($request->getUri()->getPath() . '/', rtrim($prefix, '/') . '/')) {
                 continue;
             }
 
