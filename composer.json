@@ -31,7 +31,11 @@
 	},
 	"extra": {
 		"typo3/cms": {
-			"extension-key": "slimphp_bridge"
+			"extension-key": "slimphp_bridge",
+			"version": "0.7.1",
+			"Package": {
+				"providesPackages": {}
+			}
 		}
 	},
 	"autoload": {
